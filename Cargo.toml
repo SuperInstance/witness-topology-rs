@@ -6,4 +6,9 @@ description = "Witness complex for topology approximation from point clouds"
 license = "MIT"
 repository = "https://github.com/SuperInstance/witness-topology-rs"
 
+homepage = "https://github.com/SuperInstance/witness-topology-rs"
+documentation = "https://docs.rs/witness-topology-rs"
+readme = "README.md"
+keywords = ["witness", "topology", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
